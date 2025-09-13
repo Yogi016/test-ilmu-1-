@@ -1,0 +1,20 @@
+{
+  "name": "Biodiversity Monitoring Dashboard",
+  "short_name": "BiodivDash",
+  "description": "Dashboard keanekaragaman hayati dengan dukungan offline.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
